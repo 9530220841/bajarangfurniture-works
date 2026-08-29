@@ -1,0 +1,6 @@
+# Robots.txt for Bajarang Furniture Works
+User-agent: *
+Allow: /
+
+# Sitemap Location for Googlebot and Bingbot
+Sitemap: https://www.bajarangfurnitureworks.com/sitemap.xml
